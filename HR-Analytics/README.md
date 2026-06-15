@@ -40,7 +40,7 @@ This project analyzes employee data to understand attrition and workforce trends
 
 ##  Output
 
-[Python](Dashboards.png)
+[Python](Python_Dashboards.png)
 
 [Excel](Excel_dashboard.png)
 
