@@ -2,7 +2,7 @@
 
 ##  Project Overview
 
-This project analyzes employee data to understand attrition and workforce trends.
+This project analyzes employee data to o understand attrition patterns and workforce trends using multiple tools
 
 ---
 
