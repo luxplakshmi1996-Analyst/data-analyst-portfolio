@@ -6,23 +6,13 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ##  Projects
 
-###  Customer Churn Analysis
-
- [Churn Dashboard](Customer-Churn-Analysis/churn_overview.png)
- [View Project](Customer-Churn-Analysis/)
-
-* Customer churn analysis & insights
-* Tools: Python, Pandas, Seaborn
-
----
-
 ###  Ecommerce Sales Analysis
 
  [Ecommerce Dashboard](Ecommerce-Sales-Analysis/E-commerce.png)
  [View Project](Ecommerce-Sales-Analysis/)
 
 * Sales trend and revenue analysis
-* Tools: Python, Matplotlib
+* Tools: Power Bi, Excel
 
 ---
 
@@ -33,9 +23,20 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
  [View Project](HR-Analytics/)
 
 * Employee data analysis
-* Tools: Python, EDA
+* Tools: Excel, Power Bi, Tableau, Python, EDA, Mysql 
+  
+---
+
+###  Customer Churn Analysis
+
+ [Churn Dashboard](Customer-Churn-Analysis/churn_overview.png)
+ [View Project](Customer-Churn-Analysis/)
+
+* Customer churn analysis & insights
+* Tools: Python, Pandas, Seaborn, Excel
 
 ---
+
 
 ##  Skills Demonstrated
 
