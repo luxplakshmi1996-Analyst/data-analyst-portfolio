@@ -40,7 +40,11 @@ This project analyzes customer churn data to identify factors that lead to custo
 
 ##  Sample Output
 
-[Customer behavior](churn_customer_behavior.png)
+[Churn Overview](churn_overview.png)
+
+[Customer Behavior](churn_customer_behavior.png)
+
+[Service Analysis](churn_services_analysis.png)
 
 ---
 
