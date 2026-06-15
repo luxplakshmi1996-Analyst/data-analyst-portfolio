@@ -28,7 +28,8 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  HR Analytics
 
- [HR Dashboard](HR-Analytics/powerbi_dashboard.png)
+ [Power Bi Dashboard](HR-Analytics/powerbi_dashboard.png)
+ [Tableau Dashboard](HR-Analytics/tableau_dashboard.png)
  [View Project](HR-Analytics/)
 
 * Employee data analysis
