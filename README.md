@@ -18,7 +18,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  Ecommerce Sales Analysis
 
- [Ecommerce Dashboard](Customer-Churn-Analysis/churn_overview.png)
+ [Ecommerce Dashboard](Ecommerce-Sales-Analysis/E-commerce.png)
  [View Project](Ecommerce-Sales-Analysis/)
 
 * Sales trend and revenue analysis
