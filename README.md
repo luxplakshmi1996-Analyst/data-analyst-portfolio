@@ -28,7 +28,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  HR Analytics
 
- [HR Dashboard](Customer-Churn-Analysis/churn_overview.png)
+ [HR Dashboard](HR-Analytics/powerbi_dashboard.png)
  [View Project](HR-Analytics/)
 
 * Employee data analysis
