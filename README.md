@@ -8,6 +8,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  Customer Churn Analysis
 
+ [Churn Dashboard](Customer-Churn-Analysis/churn_overview.png)
  [View Project](Customer-Churn-Analysis/)
 
 * Customer churn analysis & insights
@@ -17,6 +18,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  Ecommerce Sales Analysis
 
+ [Ecommerce Dashboard](Customer-Churn-Analysis/churn_overview.png)
  [View Project](Ecommerce-Sales-Analysis/)
 
 * Sales trend and revenue analysis
@@ -26,6 +28,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
 
 ###  HR Analytics
 
+ [HR Dashboard](Customer-Churn-Analysis/churn_overview.png)
  [View Project](HR-Analytics/)
 
 * Employee data analysis
