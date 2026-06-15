@@ -22,7 +22,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my data analysis
  [Tableau Dashboard](HR-Analytics/tableau_dashboard.png)
  [View Project](HR-Analytics/)
 
-* Employee data analysis
+* Employee data analysis to understand patterns and trends using multiple tools to compare the outputs
 * Tools: Excel, Power Bi, Tableau, Python, EDA, Mysql 
   
 ---
