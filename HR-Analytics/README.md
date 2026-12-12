@@ -1,46 +1,58 @@
-#  HR Analytics
+HR Analytics
 
-##  Project Overview
+## Project Overview
+This project analyzes employee data to understand attrition patterns and workforce trends using multiple data analytics tools.
 
-This project analyzes employee data to o understand attrition patterns and workforce trends using multiple tools
+## Objectives
+Analyze employee attrition.
+Identify key factors associated with employee attrition.
+Support HR decision-making through data analysis and visualization.
 
----
+## Tools Used
+Python
+Pandas
+MySQL
+Microsoft Excel
+Power BI
+Tableau
 
-##  Objectives
+## Key Insights
+Explored employee attrition patterns.
+Examined workforce trends using different analytical tools.
+Presented HR data through interactive dashboards and visualizations.
 
-* Analyze employee attrition
-* Identify key factors affecting performance
-* Support HR decision-making
+## Files Included
+HR Data.xlsx – HR dataset
+HR_Analytics.ipynb – Python analysis notebook
+hr_analytics.py – Python script
+mysql_queries.sql – SQL queries
+HR Analysis Dashboard.pbix – Power BI dashboard
+HR Analytics Dashboards.twbx – Tableau workbook
 
----
+## Dashboard Previews
 
-##  Tools Used
+Python
 
-* Python
-* Pandas
-* Data Visualization
+View Python Dashboard - (Python_Dashboards.png)
 
----
+Excel
 
-##  Key Insights
+View Excel Dashboard
 
-* Attrition higher in certain departments
-* Job satisfaction impacts retention
-* Salary and experience influence trends
+Power BI
 
----
+View Power BI Dashboard
 
-##  Files Included
+Tableau
 
-* HR dataset
-* Analysis notebook
-* Charts
+View Tableau Dashboard
 
----
+## Conclusion
+This project demonstrates the use of multiple data analytics tools to explore HR data, understand workforce patterns and present findings through dashboards and visualizations.
 
 ##  Output
 
-[Python](Python_Dashboards.png)
+
 
 [Excel](Excel_dashboard.png)
 
@@ -48,9 +60,4 @@ This project analyzes employee data to o understand attrition patterns and workf
 
 [Tableau](tableau_dashboard.png)
 
----
-
-##  Conclusion
-
-Provides valuable insights for improving employee retention.
 
