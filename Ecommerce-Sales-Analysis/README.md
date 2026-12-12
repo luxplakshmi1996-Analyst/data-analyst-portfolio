@@ -1,8 +1,21 @@
-#  Ecommerce Sales Analysis
+## Ecommerce Sales Analysis
 
-##  Project Overview
+## Project Overview
+This project focuses on exploring an e-commerce customer dataset and creating a Power BI dashboard to understand customer and sales-related information.
 
-This project analyzes ecommerce sales data to uncover trends and business insights.
+---
+
+## Project Objectives
+Explore the e-commerce dataset.
+Understand the available data and its structure.
+Prepare the data for visualization.
+Build a Power BI dashboard.
+
+---
+
+## Tools Used
+Power BI
+CSV Dataset
 
 ---
 
@@ -14,15 +27,11 @@ This project analyzes ecommerce sales data to uncover trends and business insigh
 
 ---
 
-##  Tools Used
 
-* Python
-* Pandas
-* Matplotlib, Seaborn
 
 ---
 
-## 📊 Key Insights
+## Key Insights
 
 * Sales peak during specific months
 * Certain categories generate higher revenue
@@ -30,15 +39,15 @@ This project analyzes ecommerce sales data to uncover trends and business insigh
 
 ---
 
-##  Files Included
+## Project Files
 
-* `sales_analysis.ipynb`
-* Dataset
-* Visualizations
+* Ecommerce_customer_data_custom_ratios.csv – Dataset
+* Ecommerce customer ratio.pbix – Power BI dashboard file
+* E-commerce.png – Dashboard screenshot
 
 ---
 
-##  Output
+## Dashboard Preview
 
 [E-Commerce Customer ratio](E-commerce.png)
 
