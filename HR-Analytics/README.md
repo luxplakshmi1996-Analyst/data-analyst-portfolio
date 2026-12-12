@@ -1,4 +1,4 @@
-**HR Analytics**
+## HR Analytics
 
 ## Project Overview
 This project analyzes employee data to understand attrition patterns and workforce trends using multiple data analytics tools.
