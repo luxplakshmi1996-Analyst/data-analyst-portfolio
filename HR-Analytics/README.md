@@ -37,7 +37,7 @@ Python
 
 Excel
 
- - [View Excel Dashboard](Excel_dashboard.png)
+ - [View Excel Dashboard](Excel_dashboards.png)
 
 Power BI
 
