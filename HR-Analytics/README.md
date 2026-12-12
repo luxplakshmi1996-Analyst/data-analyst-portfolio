@@ -33,31 +33,30 @@ HR Analytics Dashboards.twbx – Tableau workbook
 
 Python
 
-View Python Dashboard - (Python_Dashboards.png)
+ - [View Python Dashboard](Python_Dashboards.png)
 
 Excel
 
-View Excel Dashboard
+ - [View Excel Dashboard](Excel_dashboard.png)
 
 Power BI
 
-View Power BI Dashboard
+ - [View Power BI Dashboard](powerbi_dashboard.png)
 
 Tableau
 
-View Tableau Dashboard
+ - [View Tableau Dashboard](tableau_dashboard.png)
 
 ## Conclusion
 This project demonstrates the use of multiple data analytics tools to explore HR data, understand workforce patterns and present findings through dashboards and visualizations.
 
-##  Output
 
 
 
-[Excel](Excel_dashboard.png)
 
-[Power Bi](powerbi_dashboard.png)
 
-[Tableau](tableau_dashboard.png)
+
+
+
 
 
