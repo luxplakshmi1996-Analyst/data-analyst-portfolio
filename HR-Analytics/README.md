@@ -37,7 +37,7 @@ Python
 
 Excel
 
- - [View Excel Dashboard](HR-Analytics/Excel_Dashboards.png)
+ - [View Excel Dashboard](Excel_Dashboards.png)
 
 Power BI
 
