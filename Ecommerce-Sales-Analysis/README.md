@@ -20,19 +20,13 @@ CSV Dataset
 ---
 
 ##  Objectives
-
 * Analyze sales performance
 * Identify top-selling products
 * Understand customer purchase behavior
 
 ---
 
-
-
----
-
 ## Key Insights
-
 * Sales peak during specific months
 * Certain categories generate higher revenue
 * Customer buying patterns identified
@@ -40,7 +34,6 @@ CSV Dataset
 ---
 
 ## Project Files
-
 * Ecommerce_customer_data_custom_ratios.csv – Dataset
 * Ecommerce customer ratio.pbix – Power BI dashboard file
 * E-commerce.png – Dashboard screenshot
@@ -48,12 +41,10 @@ CSV Dataset
 ---
 
 ## Dashboard Preview
-
 [E-Commerce Customer ratio](E-commerce.png)
 
 ---
 
-##  Conclusion
-
-This project provides insights to improve sales and marketing strategies.
+## Project Outcome
+Created an interactive Power BI dashboard to visualize e-commerce customer data and present key information through charts and visualizations.
 
