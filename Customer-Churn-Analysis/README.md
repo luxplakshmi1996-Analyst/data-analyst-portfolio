@@ -45,11 +45,11 @@ This project analyzes customer churn data to identify factors associated with cu
 
 ##  Sample Output
 
-[View Churn Overview](churn_overview.png)
+[View Churn Overview Dashboard](churn_overview.png)
 
-[View Customer Behavior](churn_customer_behavior.png)
+[View Customer Behavior Dashboard](churn_customer_behavior.png)
 
-[View Service Analysis](churn_services_analysis.png)
+[View Service Analysis Dashboard](churn_services_analysis.png)
 
 ---
 
