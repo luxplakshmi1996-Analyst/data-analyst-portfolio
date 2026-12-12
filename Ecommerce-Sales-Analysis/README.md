@@ -41,7 +41,7 @@ CSV Dataset
 ---
 
 ## Dashboard Preview
-[E-Commerce Customer ratio](E-commerce.png)
+[View E-Commerce Customer ratio Dashboard](E-commerce.png)
 
 ---
 
