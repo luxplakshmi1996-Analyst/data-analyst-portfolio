@@ -1,33 +1,33 @@
-HR Analytics
+**HR Analytics**
 
 ## Project Overview
 This project analyzes employee data to understand attrition patterns and workforce trends using multiple data analytics tools.
 
 ## Objectives
-Analyze employee attrition.
-Identify key factors associated with employee attrition.
-Support HR decision-making through data analysis and visualization.
+* Analyze employee attrition.
+* Identify key factors associated with employee attrition.
+* Support HR decision-making through data analysis and visualization.
 
 ## Tools Used
-Python
-Pandas
-MySQL
-Microsoft Excel
-Power BI
-Tableau
+* Python
+* Pandas
+* MySQL
+* Microsoft Excel
+* Power BI
+* Tableau
 
 ## Key Insights
-Explored employee attrition patterns.
-Examined workforce trends using different analytical tools.
-Presented HR data through interactive dashboards and visualizations.
+* Explored employee attrition patterns.
+* Examined workforce trends using different analytical tools.
+* Presented HR data through interactive dashboards and visualizations.
 
 ## Files Included
-HR Data.xlsx – HR dataset
-HR_Analytics.ipynb – Python analysis notebook
-hr_analytics.py – Python script
-mysql_queries.sql – SQL queries
-HR Analysis Dashboard.pbix – Power BI dashboard
-HR Analytics Dashboards.twbx – Tableau workbook
+* HR Data.xlsx – HR dataset
+* HR_Analytics.ipynb – Python analysis notebook
+* hr_analytics.py – Python script
+* mysql_queries.sql – SQL queries
+* HR Analysis Dashboard.pbix – Power BI dashboard
+* HR Analytics Dashboards.twbx – Tableau workbook
 
 ## Dashboard Previews
 
