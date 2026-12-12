@@ -6,7 +6,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my projects and 
 
 ## 1 Ecommerce Sales Analysis
 
- [View Dashboard](Ecommerce-Sales-Analysis/E-commerce.png)
+ [View Dashboard](Ecommerce-Sales-Analysis/E-commerce.png) | 
  [View Project](Ecommerce-Sales-Analysis/)
 
 * E-commerce customer data visualization and dashboard development.
@@ -16,8 +16,8 @@ Welcome to my Data Analyst Portfolio! This repository showcases my projects and 
 
 ## 2 HR Analytics
 
- [Power Bi Dashboard](HR-Analytics/powerbi_dashboard.png)
- [Tableau Dashboard](HR-Analytics/tableau_dashboard.png)
+ [Power Bi Dashboard](HR-Analytics/powerbi_dashboard.png) | 
+ [Tableau Dashboard](HR-Analytics/tableau_dashboard.png) | 
  [View Project](HR-Analytics/)
 
 * Analyzed employee data to explore attrition and workforce patterns.
@@ -28,7 +28,7 @@ Welcome to my Data Analyst Portfolio! This repository showcases my projects and 
 
 ###  Customer Churn Analysis
 
- [View Churn Dashboard](Customer-Churn-Analysis/churn_overview.png)
+ [View Churn Dashboard](Customer-Churn-Analysis/churn_overview.png) | 
  [View Project](Customer-Churn-Analysis/)
 
 * Performed exploratory data analysis to understand customer churn patterns and behavior.
